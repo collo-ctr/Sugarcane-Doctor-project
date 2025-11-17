@@ -1,0 +1,9 @@
+causes(colletotrichum_falcatum, red_rot).
+causes(sporisorium_scitamineum, smut).
+causes(xanthomonas_albilineans, leaf_scald).
+causes(sugarcane_mosaic_virus, mosaic_virus).
+causes(aphids, mosaic_virus).
+causes(leaf_hopper, mosaic_virus).
+causes(sugarcane_borer, dead_hearts).
+causes(white_grub, root_damage).
+causes(termites, stem_damage).
